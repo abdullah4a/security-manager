@@ -30,5 +30,6 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 .mvn
+config.bat
+node_modules
